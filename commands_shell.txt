@@ -1,0 +1,2 @@
+ .\venv\Scripts\activate 
+ used to activate my py env , 1st thing to do !!!

@@ -1,0 +1,1 @@
+# scraper/__init__.py — marks directory as a Python package (intentionally empty)

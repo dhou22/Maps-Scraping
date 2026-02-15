@@ -1,0 +1,13 @@
+# ================================================================
+# Tunisie Telecom Coverage Scraper — Dependencies
+# Tested on Python 3.11.9
+# ================================================================
+
+playwright==1.44.0        # Chromium automation for JS-rendered SPAs
+pydantic==2.7.1           # Schema validation and type coercion before DB writes
+psycopg2-binary==2.9.9    # PostgreSQL adapter (binary = no system libpq needed)
+python-dotenv==1.0.1      # Loads .env secrets without hardcoding credentials
+loguru==0.7.2             # Structured, colored, rotating-file logger
+# docker + postgis 
+psycopg2-binary
+playwright
